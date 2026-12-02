@@ -26,7 +26,7 @@ Regole principali (applicate dal database, non solo dall'interfaccia):
 3. In *Authentication → URL configuration* imposta l'indirizzo del sito (es. `https://connect.tfsabano.com`) come Site URL e redirect.
 4. **Hosting statico** (Netlify, Vercel o Cloudflare Pages): build `npm run build`, cartella `dist`, variabili:
    - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_ANON_KEY` (chiave pubblica *anon*, mai la service role)
+   - `VITE_SUPABASE_ANON_KEY`: la **publishable key** (`sb_publishable_…`) o la chiave legacy *anon*; mai la secret/service role
 5. **Primo amministratore**: iscriviti dal sito, poi nel SQL editor di Supabase:
    ```sql
    UPDATE public.profili SET ruolo = 'admin', stato = 'approvato' WHERE email = 'indirizzo@tfsabano.com';

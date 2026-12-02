@@ -11,7 +11,7 @@
     "test": "bun test tests"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.47.10",
+    "@supabase/supabase-js": "^2.118.0",
     "@tanstack/react-query": "^5.62.7",
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",

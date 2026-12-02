@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Palette TFS (allineata a tfsabano.com e al CRM) */
+@theme {
+  --color-sfondo: #fdfaf4;
+  --color-carta: #fcf8f1;
+  --color-inchiostro: #26201c;
+  --color-primario: #3a312a;
+  --color-kabul: #5c4b3b;
+  --color-sabbia: #f2eade;
+  --color-tenue: #6c6158;
+  --color-oro: #ceb38d;
+  --color-bordo: #e4ddd4;
+  --color-errore: #c53637;
+  --color-successo: #4f7a5b;
+  --color-attesa: #b0823d;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+}
+
+html { background: var(--color-sfondo); }
+body { background: var(--color-sfondo); color: var(--color-inchiostro); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.01em; }
+:focus-visible { outline: 2px solid var(--color-oro); outline-offset: 2px; }
+
+.prosa h2 { font-size: 1.6rem; margin: 1.6rem 0 0.6rem; }
+.prosa h3 { font-size: 1.3rem; margin: 1.2rem 0 0.4rem; }
+.prosa p { margin: 0.6rem 0; line-height: 1.7; }
+.prosa ul, .prosa ol { margin: 0.6rem 0 0.6rem 1.4rem; }
+.prosa ul { list-style: disc; } .prosa ol { list-style: decimal; }
+.prosa li { margin: 0.25rem 0; line-height: 1.6; }
+.prosa a { text-decoration: underline; }
+.prosa em { color: var(--color-tenue); }
